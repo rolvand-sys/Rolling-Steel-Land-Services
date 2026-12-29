@@ -1,0 +1,70 @@
+@import "tailwindcss";
+@source not "../docs";
+@source not "../dist";
+
+:root {
+  --cv-primary: #B91C1C;
+  --cv-primary-dark: #991B1B;
+  --cv-primary-ink: #7F1D1D;
+  --cv-accent: #F59E0B;
+  --cv-gray: #52525B;
+  --cv-sage: #B91C1C;
+  --cv-sage-soft: #FEF2F2;
+  --cv-light-green: #FCD34D;
+  --cv-dark-surface: #111113;
+  --cv-dark-card: #1B1C20;
+  --cv-canvas: #F5F5F6;
+  --cv-border: #D4D4D8;
+  --cv-ink: #18181B;
+}
+
+@theme {
+  --font-display: "Rubik", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-sans: "Domine", Georgia, ui-serif, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--cv-canvas);
+    color: var(--cv-ink);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    font-weight: 700;
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.wood-grain-band {
+  background-color: var(--cv-dark-surface);
+  background-image:
+    radial-gradient(ellipse at 18% 15%, rgba(185, 28, 28, 0.22) 0%, transparent 56%),
+    radial-gradient(ellipse at 85% 82%, rgba(245, 158, 11, 0.14) 0%, transparent 52%);
+}
+
+@keyframes voiceBar {
+  0%, 100% {
+    transform: scaleY(0.32);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@media print {
+  @page {
+    size: letter;
+    margin: 0.45in;
+  }
+
+  body {
+    background: #FFFFFF !important;
+    color: #111113 !important;
+  }
+}

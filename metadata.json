@@ -1,0 +1,10 @@
+{
+  "name": "Rolling Steel Land Services",
+  "description": "Rolling Steel Land Services | Land Clearing, Forestry Mulching, Grading & Excavation — South Florida\n17105 78th Rd N, Loxahatchee, FL 33470 · (561) 388-0059\nLand Clearing • Forestry Mulching • Excavation • Grading • House & RV Pads • Culverts • Demolition",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
